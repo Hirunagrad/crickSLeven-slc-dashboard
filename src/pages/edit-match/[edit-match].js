@@ -1,13 +1,7 @@
 import Head from "next/head";
 import { Box, Container } from "@mui/material";
 import { DashboardLayout } from "../../components/dashboard-layout";
-import { HotelListResults } from "../../components/hotels/hotel-list";
-import { HotelListToolbar } from "../../components/hotels/hotel-list-toolbar";
 
-import { MatchCreateToolbar } from "../../components/create-match/match-create-toolbar";
-import { MtchCreateResults } from "../../components/create-match/match-create";
-import { MatchListResults } from "../../components/match-list/match-list";
-import { MatchListToolbar } from "../../components/match-list/match-list-toolbar";
 import { MtchEditResults } from "../../components/match-edit/match-edit";
 import { MatchEditToolbar } from "../../components/match-edit/match-edit-toolbar";
 import { useState } from "react";
@@ -59,7 +53,7 @@ const Page = () => {
       {autherisedornot && (
         <>
           <Head>
-            <title>Match Edit</title>
+            <title>Edit match | crickSLeven</title>
           </Head>
           <Box
             component="main"

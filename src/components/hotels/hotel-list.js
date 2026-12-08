@@ -176,7 +176,7 @@ export const HotelListResults = () => {
         pageSize={10}
         rowsPerPageOptions={[20]}
         sx={{
-          backgroundColor: "white",
+          backgroundColor: "background.paper",
           "& .MuiDataGrid-cell:hover": {
             color: "primary.main",
           },

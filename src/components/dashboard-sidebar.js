@@ -25,18 +25,22 @@ import AddCircleOutlineIcon from '@mui/icons-material/AddCircleOutline';
 import FormatListBulletedIcon from '@mui/icons-material/FormatListBulleted';
 
 const items = [
-
+  {
+    href: "/",
+    icon: <ChartBarIcon fontSize="small" />,
+    title: "Overview",
+  },
   {
     href: "/tmanager-list",
     icon: <FormatListBulletedIcon fontSize="small" />,
-    title: "TManager List",
+    title: "Team managers",
   },
 
 
   {
     href: "/create-school",
     icon: <AddCircleOutlineIcon fontSize="small" />,
-    title: "Create School",
+    title: "Create school",
   },
 
   
@@ -49,7 +53,7 @@ const items = [
   {
     href: "/login",
     icon: <LoginIcon fontSize="small" />,
-    title: "Login",
+    title: "Sign in",
   },
 
 
@@ -118,55 +122,33 @@ export const DashboardSidebar = (props) => {
       >
         <div>
           <Box sx={{ p: 3 }}>
-            {/* <NextLink href="/" passHref>
-              <a>
-                <Logo
-                  sx={{
-                    height: 42,
-                    width: 42,
-                  }}
-                />
-
-              </a>
-            </NextLink> */}
-            <h3>SLC Dashboard</h3>
-          </Box>
-          <Box sx={{ px: 2 }}>
-            <Box
-              sx={{
-                alignItems: "center",
-                backgroundColor: "rgba(255, 255, 255, 0.04)",
-                cursor: "pointer",
-                display: "flex",
-                justifyContent: "space-between",
-                px: 3,
-                py: "11px",
-                borderRadius: 1,
-              }}
-            >
-              <div>
-                <Typography color="inherit" variant="subtitle1">
-                  CrickSLeven
-                </Typography>
-                {/* <Typography color="neutral.400" variant="body2">
-                  Username
-                </Typography> */}
-              </div>
-            </Box>
+            <NextLink href="/" passHref>
+              <Box
+                component="a"
+                sx={{ display: "flex", alignItems: "center", gap: 1.5, color: "text.primary", textDecoration: "none" }}
+              >
+                <Logo sx={{ height: 42, width: 42 }} />
+                <Box>
+                  <Typography variant="h6" sx={{ lineHeight: 1.1 }}>
+                    crickSLeven
+                  </Typography>
+                  <Typography variant="body2" color="text.secondary">
+                    SLC school cricket
+                  </Typography>
+                </Box>
+              </Box>
+            </NextLink>
           </Box>
         </div>
-        <Divider
-          sx={{
-            borderColor: "#2D3748",
-            my: 3,
-          }}
-        />
+        <Divider sx={{ mx: 3, mb: 3 }} />
         <Box sx={{ flexGrow: 1 }}>
           {items.map((item) => (
             <NavItem key={item.title} icon={item.icon} href={item.href} title={item.title} />
           ))}
         </Box>
-        <Divider sx={{ borderColor: "#2D3748" }} />
+        <Box sx={{ px: 3, py: 2.5, color: "text.secondary", fontSize: 13 }}>
+          Season dashboard
+        </Box>
       </Box>
     </>
   );
@@ -178,8 +160,7 @@ export const DashboardSidebar = (props) => {
         open
         PaperProps={{
           sx: {
-            backgroundColor: "neutral.900",
-            color: "#FFFFFF",
+            color: "text.primary",
             width: 280,
           },
         }}

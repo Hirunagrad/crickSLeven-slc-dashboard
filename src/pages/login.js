@@ -2,7 +2,8 @@ import Head from "next/head";
 import Router from "next/router";
 import { useFormik } from "formik";
 import * as Yup from "yup";
-import { Box, Button, Container, Grid, LinearProgress, TextField, Typography } from "@mui/material";
+import { Box, Button, Card, Container, Grid, LinearProgress, TextField, Typography } from "@mui/material";
+import { Logo } from "../components/logo";
 import axios from "axios";
 import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
@@ -28,7 +29,7 @@ const Login = () => {
             pauseOnHover: true,
             draggable: true,
             progress: undefined,
-            theme: "light",
+            theme: "dark",
             //theme: "colored",
           });
         } else {
@@ -73,24 +74,25 @@ const Login = () => {
           minHeight: "100%",
         }}
       >
-        <Container maxWidth="sm" sx={{ position: "relative", height: "300px" }}>
+        <Container maxWidth="sm" sx={{ position: "relative", py: 8 }}>
           <ToastContainer />
+          <Card sx={{ p: { xs: 3, sm: 5 } }}>
           <form onSubmit={formik.handleSubmit}>
-            <Box
-              sx={{
-                pb: 1,
-                pt: 3,
-              }}
-            >
-              <Typography align="center" color="textSecondary" variant="body1">
-                Login TManager
-              </Typography>
+            <Box sx={{ display: "flex", alignItems: "center", gap: 1.5, mb: 4 }}>
+              <Logo sx={{ height: 42, width: 42 }} />
+              <Typography variant="h6">crickSLeven</Typography>
             </Box>
+            <Typography variant="h4" sx={{ mb: 1 }}>
+              Team manager sign in
+            </Typography>
+            <Typography color="text.secondary" sx={{ mb: 2 }}>
+              Sign in with the username and password from SLC.
+            </Typography>
             <TextField
               error={Boolean(formik.touched.username && formik.errors.username)}
               fullWidth
               helperText={formik.touched.username && formik.errors.username}
-              label="username"
+              label="Username"
               margin="normal"
               name="name"
               onBlur={formik.handleBlur}
@@ -125,6 +127,7 @@ const Login = () => {
               </Box>
             )}
           </form>
+          </Card>
         </Container>
       </Box>
     </>

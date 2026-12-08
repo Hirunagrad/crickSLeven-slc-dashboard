@@ -6,7 +6,7 @@ import ArrowBackIcon from "@mui/icons-material/ArrowBack";
 const Page = () => (
   <>
     <Head>
-      <title>404 | Pharmacy rome</title>
+      <title>Page not found | crickSLeven</title>
     </Head>
     <Box
       component="main"

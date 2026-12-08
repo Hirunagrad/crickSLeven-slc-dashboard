@@ -71,7 +71,7 @@ const Page = () => {
             <CircularProgress color="inherit" />
           </Backdrop>
           <Head>
-            <title>Home</title>
+            <title>Team managers | crickSLeven</title>
           </Head>
           <Box
             component="main"

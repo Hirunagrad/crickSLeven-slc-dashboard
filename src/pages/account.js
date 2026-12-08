@@ -7,7 +7,7 @@ import { DashboardLayout } from "../components/dashboard-layout";
 const Page = () => (
   <>
     <Head>
-      <title>Self Employee | Pharmacy Rome</title>
+      <title>Account | crickSLeven</title>
     </Head>
     <Box
       component="main"

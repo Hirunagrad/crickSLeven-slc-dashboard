@@ -28,9 +28,10 @@ export const NavItem = (props) => {
           startIcon={icon}
           disableRipple
           sx={{
-            backgroundColor: active && 'rgba(255,255,255, 0.08)',
-            borderRadius: 1,
-            color: active ? 'secondary.main' : 'neutral.300',
+            backgroundColor: active ? 'rgba(255,184,77,0.10)' : 'transparent',
+            boxShadow: active ? 'inset 3px 0 0 #FFB84D' : 'none',
+            borderRadius: 1.5,
+            color: active ? 'primary.light' : 'neutral.300',
             fontWeight: active && 'fontWeightBold',
             justifyContent: 'flex-start',
             px: 3,
@@ -38,10 +39,11 @@ export const NavItem = (props) => {
             textTransform: 'none',
             width: '100%',
             '& .MuiButton-startIcon': {
-              color: active ? 'secondary.main' : 'neutral.400'
+              color: active ? 'primary.main' : 'neutral.400'
             },
             '&:hover': {
-              backgroundColor: 'rgba(255,255,255, 0.08)'
+              backgroundColor: active ? 'rgba(255,184,77,0.14)' : 'rgba(124,200,255,0.06)',
+              color: active ? 'primary.light' : 'text.primary'
             }
           }}
         >
