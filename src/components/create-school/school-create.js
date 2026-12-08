@@ -88,7 +88,7 @@ export const MtchCreateResults = (props) => {
           pauseOnHover: true,
           draggable: true,
           progress: undefined,
-          theme: "light",
+          theme: "dark",
         });
         //Router.push("/verified.html");
         //Router.push("/").catch(console.error);

@@ -11,7 +11,7 @@ const Page = () => {
   return (
     <>
       <Head>
-        <title>Edit Room | Pharmacy</title>
+        <title>Review | crickSLeven</title>
       </Head>
       <Box
         component="main"

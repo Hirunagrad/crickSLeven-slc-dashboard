@@ -93,7 +93,7 @@ export const ReviewListResults = () => {
         pageSize={10}
         rowsPerPageOptions={[10]}
         sx={{
-          backgroundColor: "white",
+          backgroundColor: "background.paper",
           "& .MuiDataGrid-cell:hover": {
             color: "primary.main",
           },

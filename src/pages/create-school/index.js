@@ -72,7 +72,7 @@ const Page = () => {
       {autherisedornot && (
         <>
           <Head>
-            <title>Match Create</title>
+            <title>Create school | crickSLeven</title>
           </Head>
           <Box
             component="main"

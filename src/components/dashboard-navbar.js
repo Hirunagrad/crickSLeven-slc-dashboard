@@ -10,8 +10,10 @@ import { Users as UsersIcon } from '../icons/users';
 import { AccountPopover } from './account-popover';
 
 const DashboardNavbarRoot = styled(AppBar)(({ theme }) => ({
-  backgroundColor: theme.palette.background.paper,
-  boxShadow: theme.shadows[3]
+  backgroundColor: 'rgba(10, 14, 39, 0.72)',
+  backdropFilter: 'blur(14px)',
+  borderBottom: `1px solid ${theme.palette.divider}`,
+  boxShadow: 'none'
 }));
 
 export const DashboardNavbar = (props) => {
@@ -79,9 +81,12 @@ export const DashboardNavbar = (props) => {
               cursor: 'pointer',
               height: 40,
               width: 40,
-              ml: 1
+              ml: 1,
+              bgcolor: 'rgba(255,184,77,0.12)',
+              color: 'primary.light',
+              border: '1px solid rgba(255,184,77,0.4)'
             }}
-            src="/static/images/avatars/avatar_1.png"
+            alt="Account"
           >
             <UserCircleIcon fontSize="small" />
           </Avatar>

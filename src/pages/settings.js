@@ -8,7 +8,7 @@ const Page = () => (
   <>
     <Head>
       <title>
-        Settings | Pharmacy Rome
+        Settings | crickSLeven
       </title>
     </Head>
     <Box

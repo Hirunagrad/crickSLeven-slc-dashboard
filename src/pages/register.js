@@ -35,7 +35,7 @@ const Register = () => {
             pauseOnHover: true,
             draggable: true,
             progress: undefined,
-            theme: "light",
+            theme: "dark",
           });
 
           setTimeout(() => {
@@ -82,7 +82,7 @@ const Register = () => {
   return (
     <>
       <Head>
-        <title>Admin Register | Pharmacy</title>
+        <title>Register | crickSLeven</title>
       </Head>
       <Box
         component="main"

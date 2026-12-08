@@ -138,7 +138,7 @@ export const TManagerListResults = (props) => {
             pauseOnHover: true,
             draggable: true,
             progress: undefined,
-            theme: "light",
+            theme: "dark",
           });
           fetchData();
         });
@@ -232,7 +232,7 @@ export const TManagerListResults = (props) => {
               pageSize={10}
               rowsPerPageOptions={[10]}
               sx={{
-                backgroundColor: "white",
+                backgroundColor: "background.paper",
                 "& .MuiDataGrid-cell:hover": {
                   color: "primary.main",
                 },

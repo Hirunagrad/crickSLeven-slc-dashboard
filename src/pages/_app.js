@@ -1,4 +1,6 @@
 import { Fragment } from 'react';
+import '@fontsource-variable/unbounded';
+import '@fontsource-variable/manrope';
 import Head from 'next/head';
 import { CacheProvider } from '@emotion/react';
 import { LocalizationProvider } from '@mui/x-date-pickers/LocalizationProvider';
@@ -23,7 +25,7 @@ const App = (props) => {
     <CacheProvider value={emotionCache}>
       <Head>
         <title>
-          Pharmacy Rome
+          crickSLeven | SLC Dashboard
         </title>
         <meta
           name="viewport"

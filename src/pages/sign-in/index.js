@@ -79,7 +79,7 @@ const Page = () => {
   return (
     <>
       <Head>
-        <title>Sign in | Pharmacy Rome</title>
+        <title>Sign in | crickSLeven</title>
       </Head>
       <Box
         component="main"
