@@ -1,11 +1,10 @@
 module.exports = {
   reactStrictMode: true,
-  // Next 12 starts one build worker per CPU. On Vercel's many-core build
-  // machines those workers stalled while collecting page data, so keep the
-  // pool small and allow a little more time per page.
+  // Next 12's child-process build workers stalled on Vercel while
+  // collecting page data. Use a single worker thread instead.
   experimental: {
-    cpus: 2,
-    workerThreads: false
+    cpus: 1,
+    workerThreads: true
   },
   staticPageGenerationTimeout: 180
 };
